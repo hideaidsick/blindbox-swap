@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>San-X Universe ~Happiness to you~ 2026 盲盒交換站（非官方）</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f0ec,#232020);--card:light-dark(#fffdfb,#2e2a29);--ink:light-dark(#4a4044,#ede6e3);--mut:light-dark(#8c8086,#b3a8a6);--line:light-dark(#e6ddd8,#433c3a);--rose:light-dark(#a46f76,#d4a5aa);--rose2:light-dark(#f1e4e4,#43363a);--coco:light-dark(#6c7c66,#b5c2ad);--coco2:light-dark(#e5eae1,#343a31);--warn:light-dark(#86694a,#d9c3a0);--warn2:light-dark(#f3ece0,#3a342a);--hd:light-dark(#eadcda,#3a3033);--on:light-dark(#fff,#232020)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+h2{font-size:18px;margin:0 0 10px}
+.btn{min-height:46px;padding:0 16px;border-radius:12px;border:0;background:var(--rose);color:var(--on);font-weight:700}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.btn.small{min-height:36px;padding:0 12px;font-size:14px}
+.btn:disabled{opacity:.5}
+.mut{color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--hd);color:var(--ink);padding:14px 16px 16px;text-align:center}
+.top .ev{margin:0;font-size:13px;opacity:.92;letter-spacing:.3px}
+.top h1{margin:2px 0 0;font-size:26px;line-height:1.15;color:var(--rose)}
+.top .un{display:inline-block;margin-top:6px;font-size:12px;padding:2px 10px;border-radius:999px;background:var(--card);color:var(--mut)}
+.top .cnt{margin:8px 0 0;font-size:15px;font-weight:700;color:var(--coco)}.top .cnt b{font-size:20px;color:var(--rose)}
+main{max-width:560px;margin:0 auto;padding:14px 12px 40px}
+.card{background:var(--card);border-radius:18px;padding:16px;margin-bottom:12px}
+.bar{border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:15px;background:var(--warn2);color:var(--warn)}
+.bar .btn{margin-top:8px;width:100%}
+.foot{text-align:center;color:var(--mut);font-size:13px;margin-top:20px}
+</style>
+<header class="top">
+  <p class="ev">San-X Universe ~Happiness to you~ 2026</p>
+  <h1>盲盒交換站</h1>
+  <span class="un">非官方・個人發起</span>
+  <p class="cnt" id="cnt" hidden>大家已經成功交換 <b id="cntN">0</b> 次</p>
+</header>
+
+<main>
+<div class="bar" id="netBar" hidden>連不上伺服器，請檢查網路，稍後會自動重試。</div>
+
+<style>
+.slogan{text-align:center;margin:6px 0 14px}
+.slogan b{display:block;font-size:28px;line-height:1.2;color:var(--rose)}
+.slogan span{font-size:15px;color:var(--mut)}
+.rules{list-style:none;margin:0;padding:0}
+.rules li{text-wrap:pretty;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.rules li:last-child{border:0}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.seg button{min-height:46px;border-radius:12px;border:2px solid var(--line);background:transparent;font-weight:700}
+.seg button.on{background:var(--rose);border-color:var(--rose);color:var(--on)}
+label.f{display:block;font-size:14px;color:var(--mut);margin-bottom:10px}
+label.f input{display:block;width:100%;height:50px;margin-top:4px;padding:0 12px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-size:17px}
+.hint{font-size:13px;color:var(--warn);background:var(--warn2);border-radius:10px;padding:8px 10px;margin:-4px 0 12px}
+.full{width:100%}
+.link{background:none;border:0;color:var(--rose);font-weight:700;padding:10px 0;text-decoration:underline}
+</style>
+<section id="vLand" hidden>
+  <div class="slogan"><b>抵制黃牛 戰勝運氣</b><span>這個網站是為了讓今天有買的人，換到想要的款</span><br><span>網站將在 12/21 凌晨 00:00 下架，屆時會清空所有私人個資</span></div>
+  <div class="card"><ul class="rules" id="rulesA"></ul></div>
+  <div class="card" id="regCard">
+    <h2>開始登記</h2>
+    <div class="seg" id="segA"><button data-t="ig" class="on">IG</button><button data-t="line">LINE</button></div>
+    <label class="f"><span id="cLabelA">IG 帳號</span><input id="cA" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="例如 sanx_lover"></label>
+    <p class="hint" id="hintA"></p>
+    <label class="f">現場位置／穿著（選填，方便對方找你）<input id="nA" autocomplete="off" maxlength="30" placeholder="例如 粉色外套、在入口"></label>
+    <button class="btn full" id="regBtn">開始登記</button>
+    <button class="link" id="showRec">已經登記過？用代碼找回</button>
+    <div id="recBox" hidden>
+      <label class="f">找回代碼（8 碼）<input id="recIn" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="XXXX-XXXX"></label>
+      <button class="btn ghost full" id="recBtn">找回我的資料</button>
+    </div>
+  </div>
+  <div class="card" id="closedCard" hidden><h2>系統已關站</h2><p class="mut" style="margin:0">活動發起人已帶著心愛的娃，及破洞的錢包回到自己的宇宙。</p></div>
+</section>
+
+<style>
+.code{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.code b{font-size:26px;letter-spacing:2px;font-family:ui-monospace,Menlo,monospace}
+.me{margin-top:8px;font-size:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:5px 11px;border-radius:999px;font-size:14px;font-weight:700;background:var(--coco2);color:var(--coco)}
+.chip.w{background:var(--rose2);color:var(--rose)}
+.chip small{font-weight:500;opacity:.85}
+.grp{margin-top:8px}.grp>span{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.warnbox{background:var(--warn2);color:var(--warn);border-radius:14px;padding:12px 14px;margin-bottom:12px;font-size:14px}
+.warnbox b{display:block;margin-bottom:4px;font-size:15px}
+.warnbox p{margin:2px 0}
+.mc{background:var(--card);border-radius:18px;padding:14px;margin-bottom:12px;border:2px solid var(--rose)}
+.mc.done{border-color:transparent;opacity:.92}
+.mh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tag{font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--rose2);color:var(--rose)}
+.tag.ok{background:var(--coco2);color:var(--coco)}
+.mh .it{font-size:20px;font-weight:800}
+.role{font-size:15px;margin:6px 0 10px}
+.who{background:var(--rose2);border-radius:12px;padding:10px 12px;margin-bottom:10px}
+.who .cv{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:17px;font-weight:800}
+.who a{color:var(--rose)}
+.star{font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--rose);color:var(--on)}
+.exp{font-weight:700;color:var(--rose);margin:10px 0 4px}
+.sl{font-size:13px;color:var(--mut);margin:0 0 10px}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.acts .btn:first-child{grid-column:1/-1}
+.rep{background:none;border:0;color:var(--mut);font-size:13px;text-decoration:underline;padding:10px 0 0}
+.btn small.gt{display:block;font-size:12px;font-weight:500;line-height:1.2}
+.btn:disabled{opacity:.55}
+.sec{font-size:15px;color:var(--mut);margin:16px 4px 8px;font-weight:700}
+.mc.end{border-color:transparent}
+.mc.end .mh .mut{font-size:13px}
+.seen{margin-left:auto;font-size:13px;font-weight:700;color:var(--mut)}.seen.y{color:var(--coco)}
+.notice{background:var(--warn2);color:var(--warn);border-radius:10px;padding:8px 10px;margin:0 0 10px;font-size:14px;font-weight:700}
+.empty{color:var(--mut);margin:0}
+.cx{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:var(--warn2);color:var(--warn);font-weight:700;font-size:15px}
+.wl{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.wl div{display:flex;justify-content:space-between;gap:8px;font-size:15px}
+</style>
+<section id="vMain" hidden>
+  <div class="bar" id="phaseBar" hidden></div>
+  <div class="bar" id="pauseBar" hidden><b>系統暫時停止幫你配對</b><div id="pauseWhy"></div><div>還想換的話，按下方按鈕，排隊順序不變。</div><button class="btn" id="resumeBtn">我還在現場，繼續配對</button></div>
+  <div class="bar" id="frozenBar" hidden>你的帳號被 2 個人檢舉，已停止配對。</div>
+
+  <div class="card">
+    <div class="code"><div><span class="mut">如果你的許願是行李，這個就是你的寄放密碼紙，請截圖牢記</span><br><b id="myCode"></b></div></div>
+    <div class="me"><span id="myContact"></span><button class="btn ghost small" id="editMe">修改</button></div>
+  </div>
+
+  <h2 style="margin:18px 4px 10px">我的配對</h2>
+  <div class="warnbox" id="fraud" hidden><b>防詐提醒</b>
+    <p>・只在會場面交，當場驗貨</p>
+    <p>・對方本人沒出現，卻要求匯款、寄送，一律是詐騙</p>
+    <p>・要你點連結、給驗證碼的，也是詐騙</p>
+    <p>・主辦人不會私訊任何人要錢</p>
+    <p>・有疑慮打 165</p>
+  </div>
+  <div class="bar" id="capBar" hidden>你同時最多 5 組，完成一組，系統會自動配下一位。</div>
+  <div id="matchList"></div>
+
+  <h2 style="margin:18px 4px 10px">我的清單</h2>
+  <div class="card">
+    <div id="myList"></div>
+    <button class="btn full" id="editList" style="margin-top:12px">勾選「上架」和「許願」</button>
+  </div>
+
+  <details class="card"><summary style="font-weight:700;cursor:pointer;min-height:28px">交換規則</summary><ul class="rules" id="rulesB" style="margin-top:8px"></ul></details>
+</section>
+
+<p class="foot">非官方|非官方|非官方・12/21 自動刪除全部資料</p>
+</main>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column}
+.sh-top{display:flex;align-items:center;gap:8px;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line)}
+.sh-top b{flex:1;text-align:center;font-size:17px}
+.sh-body{flex:1;overflow:auto;padding:12px;max-width:560px;width:100%;margin:0 auto}
+.sh-foot{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--card);border-top:1px solid var(--line)}
+.sh-foot span{flex:1;font-size:15px}
+.stabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:6px}
+.stabs button{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:700;padding:0 2px;font-size:15px;white-space:nowrap}
+.stabs button.on{background:var(--rose);border-color:var(--rose);color:var(--on)}
+.stabs em{font-style:normal;font-size:11px;margin-left:1px}
+.lim{font-size:13px;color:var(--mut);margin:4px 2px 10px}
+.irow{background:var(--card);border-radius:16px;padding:10px 12px;margin-bottom:8px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.irow .nm{flex:1 1 9em}
+.irow .nm b{font-size:17px;display:block}
+.irow .st{font-size:13px;color:var(--mut)}
+.hot{font-size:12px;font-weight:700;color:var(--on);background:var(--rose);border-radius:999px;padding:1px 7px;margin-left:4px}
+.ia{display:flex;gap:6px;margin-left:auto}
+.tg{height:44px;min-width:64px;padding:0 12px;border-radius:12px;border:2px solid var(--coco);background:var(--coco);font-weight:700;color:var(--on)}
+.tg.w{background:var(--rose);border-color:var(--rose)}.tg.w.on{box-shadow:0 0 0 3px var(--rose2);border-color:var(--card)}
+.tg:disabled{opacity:.3}
+.step{display:inline-flex;align-items:center;height:44px;border-radius:12px;background:var(--coco);color:var(--on)}
+.step button{width:40px;height:44px;border:0;background:transparent;color:inherit;font-size:22px}
+.step b{white-space:nowrap;font-size:15px}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(20,8,12,.45);display:flex;align-items:flex-end;justify-content:center}
+.mbox{background:var(--card);width:100%;max-width:480px;border-radius:22px 22px 0 0;padding:20px 18px 24px;max-height:90vh;overflow:auto}
+@media(min-width:600px){.modal{align-items:center}.mbox{border-radius:22px}}
+.mbox h3{margin:0 0 8px;font-size:19px}.mbox p{margin:0 0 14px;color:var(--mut)}
+.mrow{display:flex;gap:8px;flex-wrap:wrap}.mrow .btn{flex:1}
+.rs{display:grid;gap:8px;margin-bottom:12px}.rs .btn{text-align:left}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:15px;max-width:92vw;text-align:center}
+</style>
+<div class="sheet" id="sheet" hidden>
+  <div class="sh-top"><button class="btn ghost small" id="shClose">取消</button><b>勾選上架和許願</b><span style="width:56px"></span></div>
+  <div class="sh-body">
+    <div class="stabs" id="stabs"></div>
+    <p class="lim" id="lim"></p>
+    <div id="items"></div>
+  </div>
+  <div class="sh-foot"><span id="shSum"></span><button class="btn" id="shSave" style="min-width:110px">儲存</button></div>
+</div>
+<div class="modal" id="modal" hidden><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast" hidden></div>
+
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SERIES=[['charm','吊飾','絨毛公仔吊飾盲盒'],['mirror','鏡子','隨身鏡盲包'],['clip','髮夾','髮夾盲盒'],['bag','束口袋','束口袋盲包'],['daruma','達摩','達摩絨毛公仔盲盒']];
+const ITEMS={rk:'拉拉熊',tk:'蜥蜴',tp:'趴趴熊',af:'阿福羅犬',kg:'烤焦麵包',sp:'夏波',sc:'深情馬戲團',drr:'拉拉熊（紅）',dry:'拉拉熊（黃）',dkp:'小白熊（粉）',dcw:'小黃雞（白）',dbg:'茶小熊（綠）'};
+const SITEMS={charm:['rk','tk','tp','af','kg','sp'],mirror:['rk','tk','tp','af','kg','sp'],clip:['rk','tk','tp','af','kg','sp'],bag:['rk','tk','tp','af','kg','sc'],daruma:['drr','dry','dkp','dcw','dbg']};
+const sName=s=>(SERIES.find(x=>x[0]===s)||[0,s])[1];
+const iName=i=>ITEMS[i]||i;
+const RULES=['非官方・個人發起','強烈建議同系列互換、原價出/收','沒有上架也能許願，但會排在有上架的人後面','建議不要轉帳購買，展期很長，歡迎自己來逛','配對成功後請現場面交，僅保留 3 小時，未交易將重新釋出','提防詐騙：要求先匯款、傳賣貨便連結，直接按檢舉'];
+const ERR={E_AUTH:'登入失敗，請重新整理再試',E_PHASE:'現在不是開放時間（12/18 開放登記和配對）',E_CONTACT:'帳號請用英文、數字和 . _ -（2～30 字）',E_NO_USER:'請先登記',E_FROZEN:'你的帳號已停止配對',E_BAD:'資料有誤，請重新整理',E_QTY:'每一款最多上架 10 個',E_BOTH:'同一款不能同時上架和許願',E_WANT_LIMIT:'每個系列最多許願 2 款',E_NEED_HAVE:'要先上架至少 1 款，才能許願',E_MATCH:'這組配對已經結束了',E_ROLE:'你不能按這個按鈕',E_TOO_EARLY:'還沒到可以按的時間',E_REPORT_WINDOW:'已超過可以檢舉的時間',E_REPORT_DUP:'你已經檢舉過這個人',E_REPORT_LIMIT:'每個帳號最多檢舉 2 人',E_BLOCKED:'這個帳號已被停止使用',E_CONTACT_LOCKED:'配對過之後就不能修改 IG／LINE',E_CODE:'找不到這組代碼，請再確認',E_TOO_MANY:'嘗試太多次，請 10 分鐘後再試',E_TOO_MANY_ACC:'這個 IG／LINE 已登記太多次，換手機請用找回代碼',E_HAS_ACCOUNT:'這支手機已經有登記資料，不能再找回別的帳號'};
+const CLOSE_AT=new Date('2026-12-21T00:00:00+08:00');
+for(const id of ['#rulesA','#rulesB'])$(id).innerHTML=RULES.map(r=>`<li>${esc(r)}</li>`).join('');
+
+let sb=null,S=null,busy=false,F=null,timer=0;
+const cfg=window.SWAP_CONFIG||{};
+try{sb=window.supabase.createClient(cfg.url,cfg.key,{auth:{persistSession:true,autoRefreshToken:true}})}catch(e){sb=null}
+
+function setCount(n){n=Number(n)||0;$('#cnt').hidden=!(n>0)||(S&&S.phase==='closed');$('#cntN').textContent=n.toLocaleString()}
+function toast(m){const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,3000)}
+function modal(title,text,actions,extra){
+ const b=$('#mbox');b.innerHTML=`<h3>${esc(title)}</h3>${text?`<p>${esc(text)}</p>`:''}${extra||''}<div class="mrow"></div>`;
+ const row=b.querySelector('.mrow');
+ for(const a of actions){const x=document.createElement('button');x.className='btn '+(a.cls||'');x.textContent=a.label;x.onclick=()=>{if(!a.keep)closeModal();a.fn&&a.fn()};row.appendChild(x)}
+ $('#modal').hidden=false;return b;
+}
+function closeModal(){$('#modal').hidden=true;$('#mbox').innerHTML=''}
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+const errMsg=e=>{const m=String(e&&(e.message||e.err||e)||'');const k=(m.match(/E_[A-Z_]+/)||[])[0];if(k&&ERR[k])return ERR[k];if(/fetch|network|Failed/i.test(m))return '網路不穩，請稍後再試';return '發生錯誤，請稍後再試'};
+
+async function ensureSession(){
+ const {data}=await sb.auth.getSession();if(data&&data.session)return true;
+ const r=await sb.auth.signInAnonymously();
+ if(r.error){toast(r.error.status===429?'現在登記的人太多，請等 1 分鐘再試':'登入失敗，請稍後再試');return false}
+ return true;
+}
+async function rpc(fn,args){
+ if(busy)return null;busy=true;
+ try{
+  const {data,error}=await sb.rpc(fn,args||{});
+  if(error){
+   if(error.message&&/fetch|network/i.test(error.message)){$('#netBar').hidden=false}
+   toast(errMsg(error));return null;
+  }
+  $('#netBar').hidden=true;
+  if(data&&data.err){toast(errMsg(data.err));return null}
+  S=data;render();return data;
+ }catch(e){$('#netBar').hidden=false;toast(errMsg(e));return null}
+ finally{busy=false}
+}
+
+/* ---------- landing ---------- */
+let ctype='ig';
+const HINT={ig:'請到 IG 設定允許陌生人傳訊息，配對後也要留意「訊息請求」',line:'請到 LINE 設定打開「允許利用 ID 加入好友」'};
+function setType(seg,t,label,hint,input){ctype=t;for(const b of seg.querySelectorAll('button'))b.classList.toggle('on',b.dataset.t===t);label.textContent=t==='ig'?'IG 帳號':'LINE ID';hint.textContent=HINT[t];input.placeholder=t==='ig'?'例如 sanx_lover':'例如 sanx1218'}
+$('#segA').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setType($('#segA'),b.dataset.t,$('#cLabelA'),$('#hintA'),$('#cA'))});
+setType($('#segA'),'ig',$('#cLabelA'),$('#hintA'),$('#cA'));
+const validContact=v=>/^@?[A-Za-z0-9._-]{2,30}$/.test(v.trim());
+$('#regBtn').onclick=async()=>{
+ const c=$('#cA').value.trim();if(!validContact(c)){toast(ERR.E_CONTACT);return}
+ if(!sb){toast('網站設定還沒完成');return}
+ $('#regBtn').disabled=true;
+ try{if(await ensureSession())await rpc('swap_register',{p_type:ctype,p_contact:c,p_note:$('#nA').value})}finally{$('#regBtn').disabled=false}
+};
+$('#showRec').onclick=()=>{$('#recBox').hidden=!$('#recBox').hidden};
+$('#recBtn').onclick=async()=>{
+ const v=$('#recIn').value.replace(/[^A-Za-z0-9]/g,'');if(v.length!==8){toast('找回代碼是 8 碼');return}
+ if(!sb){toast('網站設定還沒完成');return}
+ if(await ensureSession()){const r=await rpc('swap_recover',{p_code:v});if(r&&r.me)toast('已找回，代碼已更新，請重新截圖')}
+};
+
+/* ---------- main ---------- */
+function show(){
+ const closed=(S&&S.phase==='closed')||(!S&&Date.now()>=CLOSE_AT.getTime());
+ const reg=S&&S.me;
+ $('#vLand').hidden=!!reg&&!closed;$('#vMain').hidden=!reg||closed;
+ $('#regCard').hidden=closed;$('#closedCard').hidden=!closed;
+}
+function chip(s,i,q,cls,extra){return `<span class="chip ${cls||''}">${esc(sName(s))}・${esc(iName(i))}${q>1?' ×'+q:''}${extra?` <small>${esc(extra)}</small>`:''}</span>`}
+function hm(t){const d=new Date(t);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')}
+function contactHtml(o){
+ const c=esc(o.contact);
+ const link=o.contact_type==='ig'?`<a href="https://www.instagram.com/${encodeURIComponent(o.contact)}/" target="_blank" rel="noopener">@${c}</a>`:`<span>${c}</span>`;
+ return `<div class="cv"><span class="mut" style="font-weight:500">${o.contact_type==='ig'?'IG':'LINE ID'}</span>${link}<button class="btn ghost small" data-copy="${c}">複製</button></div>${o.note?`<div class="mut">位置／穿著：${esc(o.note)}</div>`:''}`;
+}
+function render(){
+ setCount(S&&S.swaps);show();if(!S||!S.me)return;
+ const me=S.me,open=S.phase==='open';
+ $('#myCode').textContent=me.code.slice(0,4)+'-'+me.code.slice(4);
+ $('#myContact').innerHTML=`${me.contact_type==='ig'?'IG @':'LINE '}${esc(me.contact)}${me.note?`・<span class="mut">${esc(me.note)}</span>`:''}`;
+ const pb=$('#phaseBar');
+ pb.hidden=S.phase==='open';
+ pb.textContent=S.phase==='before'?'12/18 00:00 才開放登記和配對':S.phase==='view'?'現在只能查看已配對的聯絡方式，12/21 00:00 關閉並刪除資料':'';
+ $('#pauseBar').hidden=!(me.paused&&open);
+ const pz=me.pause,who=pz?(pz.contact_type==='ig'?'@':'LINE ')+pz.contact:'';
+ $('#pauseWhy').textContent=!pz?'':pz.reason==='noreply'?`${who} 回報聯絡不到你，這組已取消。`:`你和 ${who} 的「${sName(pz.s)}・${iName(pz.i)}」超過 3 小時沒完成，已自動取消。`;$('#frozenBar').hidden=!me.frozen;
+ if(me.frozen)$('#frozenBar').textContent='你的帳號被 2 個人檢舉，已停止配對。如果是誤會，請私訊發起人 Threads：@potooholic。';
+ $('#editMe').hidden=!open||me.frozen;$('#editList').hidden=!open||me.frozen;
+ const off=Date.parse(S.now)-Date.now(),nowS=()=>Date.now()+off;
+ const mineDone=m=>m.role==='give'?!!m.given_at:!!m.received_at;
+ const act=S.matches.filter(m=>m.status==='active'&&!mineDone(m));
+ const done=S.matches.filter(m=>m.status==='done'||(m.status==='active'&&mineDone(m)));
+ const ended=S.matches.filter(m=>m.status!=='active'&&m.status!=='done');
+ $('#fraud').hidden=!act.length;
+ $('#capBar').hidden=!(open&&me.give_active>=5&&me.give_left>0);
+ const gate=(m,min)=>{const t=Date.parse(m.created_at)+min*60000;return nowS()>=t?'':hm(t)};
+ const B=(m,a,label,min,cls)=>{const g=min?gate(m,min):'';return `<button class="btn ${cls===undefined?'ghost':cls}" data-act="${a}" data-id="${m.id}" ${g?'disabled':''}>${label}${g?`<small class="gt">${g} 後可按</small>`:''}</button>`};
+ const rep=m=>{if(m.status==='cancelled'||(!open&&S.phase!=='view'))return '';if(m.reported)return '<p class="mut" style="margin:8px 0 0">你已檢舉這個人</p>';if(m.can_report)return `<button class="rep" data-act="report" data-id="${m.id}">檢舉這個人</button>`;const g=gate(m,10);return g&&!me.frozen&&me.reports_left>0?`<p class="mut" style="margin:8px 0 0">檢舉：${g} 後可按</p>`:''};
+ let h='';
+ if(!act.length){
+  const wants=S.entries.filter(e=>e.k==='want');
+  h+=`<div class="card"><p class="empty">${me.frozen?'帳號已停止配對。':wants.length?'目前沒有進行中的配對。系統會自動幫你配，過一陣子回來看看。':'先勾選你要「上架」和「許願」的款式，系統就會自動配對。'}</p>${wants.length&&!me.frozen?`<div class="wl">${wants.map(e=>`<div><span>${esc(sName(e.s))}・${esc(iName(e.i))}</span><b>${e.matched?'已配對':'排第 '+e.rank+' 位'}</b></div>`).join('')}</div>`:''}${!me.frozen&&wants.some(e=>e.busy&&!e.matched)?'<p class="mut" style="margin:10px 0 0">有人上架了，但正在交換中，輪到你會自動配對。</p>':''}</div>`;
+ }
+ for(const m of act){
+  const give=m.role==='give',o=m.other;
+  let note='',btns='';
+  if(give){
+   note=m.received_at?'對方已標記收到，交出去後請按「已交貨」':'';
+   btns=B(m,'given','已交貨',5,'')+(m.received_at?'':B(m,'decline','不換')+B(m,'gone','這款沒了')+B(m,'noreply','對方沒回',30));
+  }else{
+   note=m.given_at?'對方標記已交貨，你收到了嗎？':'';
+   btns=B(m,'received','已收到',5,'')+(m.given_at?'':B(m,'noreply','對方沒回',30));
+  }
+  h+=`<article class="mc"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><span class="it">${esc(iName(m.i))}</span><span class="seen ${m.other_seen?'y':''}">${m.other_seen?'對方已讀':'對方未讀'}</span></div>
+  <p class="role">${give?'你上架的這一款，對方許願了':'對方上架了你的願望商品'}</p>
+  ${note?`<p class="notice">${note}</p>`:''}
+  <div class="who">${contactHtml(o)}</div>
+  ${o.haves.length?`<div class="grp"><span>對方的上架（可以談怎麼換）</span><div class="chips">${o.haves.map(x=>chip(x.s,x.i,x.q)).join('')}</div></div>`:''}
+  ${o.wants.length?`<div class="grp"><span>對方的願望商品</span><div class="chips">${o.wants.map(x=>chip(x.s,x.i,1,'w')).join('')}</div></div>`:''}
+  <p class="exp">${hm(m.expires_at)} 前沒完成，自動釋放</p>
+  <p class="sl">建議同系列互換、不要轉帳購買・配對後請現場面交</p>
+  ${open?`<div class="acts">${btns}</div>${rep(m)}`:''}
+  </article>`;
+ }
+ if(done.length)h+='<p class="sec">已完成</p>';
+ for(const m of done){
+  const lab=m.status==='done'?'已完成':m.role==='give'?'你已交貨':'你已收到';
+  h+=`<article class="mc end"><div class="mh"><span class="tag ok">${lab}</span><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b></div><div class="who" style="margin:10px 0 0">${contactHtml(m.other)}</div>${rep(m)}</article>`;
+ }
+ const WHY={declined:m=>m.role==='give'?'你選了不換':'對方選了不換',noreply:()=>'有一方回報聯絡不到，已取消',expired:()=>'超過 3 小時沒完成，已自動取消',reported:()=>'已檢舉，配對結束',gone:m=>m.role==='give'?'你標記這款沒了':'對方表示這款已經沒了',cancelled:()=>'已取消：對方被多人檢舉，請不要再私下交易'};
+ if(ended.length)h+='<p class="sec">最近結束（3 小時內可以檢舉）</p>';
+ for(const m of ended){
+  if(m.status==='cancelled'){h+=`<article class="mc end"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b></div><p class="cx">${esc(WHY.cancelled())}</p><p class="mut" style="margin:6px 0 0"><s>${m.other.contact_type==='ig'?'IG @':'LINE '}${esc(m.other.contact)}</s></p></article>`;continue}
+  h+=`<article class="mc end"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b><span class="mut">${esc((WHY[m.status]||(()=>''))(m))}</span></div><div class="who" style="margin:10px 0 0">${contactHtml(m.other)}</div>${rep(m)}</article>`;
+ }
+ $('#matchList').innerHTML=h;
+ const hv=S.entries.filter(e=>e.k==='have'),wt=S.entries.filter(e=>e.k==='want');
+ $('#myList').innerHTML=(hv.length?`<div class="grp" style="margin:0"><span>上架</span><div class="chips">${hv.map(e=>chip(e.s,e.i,e.q)).join('')}</div></div>`:'<p class="empty">還沒有上架。</p>')+
+  (wt.length?`<div class="grp"><span>願望商品</span><div class="chips">${wt.map(e=>chip(e.s,e.i,1,'w',me.frozen?'':e.matched?'已配對':'第 '+e.rank+' 位')).join('')}</div></div>`:'');
+}
+$('#matchList').addEventListener('click',e=>{
+ const cp=e.target.closest('[data-copy]');
+ if(cp){const v=cp.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(()=>toast('已複製'),()=>toast(v));return}
+ const b=e.target.closest('[data-act]');if(!b||b.disabled)return;
+ const id=Number(b.dataset.id),a=b.dataset.act;
+ const m=(S.matches||[]).find(x=>x.id===id);if(!m)return;
+ const who=(m.other.contact_type==='ig'?'@':'LINE ')+m.other.contact,it=`「${sName(m.s)}・${iName(m.i)}」`;
+ const T={given:['確定已經交貨？','你的上架會扣 1 個。','已交貨',`你已經把${it}交給 ${who} 了嗎？`,'已經交了'],
+  received:['確定已經收到？','這款會從你的願望商品移除。','已收到',`你已經從 ${who} 拿到${it}了嗎？`,'已經收到了'],
+  decline:['不換給這個人？','系統會換下一位許願的人。','不換'],gone:['這款已經沒了？','這一款會從你的上架移除。','沒了'],
+  noreply:['對方沒回應？','這組會取消，系統幫你配下一位；對方會被暫停配對。','取消這組'],
+  report:1}[a];
+ if(!T)return;
+ if(a==='report'){
+  const RS=[['pay','要求先匯款'],['link','傳賣貨便或其他連結'],['ship','要求寄送或加價'],['noshow','約好了卻沒出現'],['other','其他']];
+  const box=modal('檢舉這個人？','選一個原因。每個帳號最多檢舉 2 人，被 2 個人檢舉就會停止配對。',[{label:'返回',cls:'ghost'}],
+   `<div class="rs">${RS.map(([k,l])=>`<button class="btn ghost" data-r="${k}">${l}</button>`).join('')}</div>`);
+  box.querySelector('.rs').addEventListener('click',async ev=>{const x=ev.target.closest('[data-r]');if(!x)return;closeModal();const r=await rpc('swap_act',{p_match:id,p_action:'report',p_reason:x.dataset.r});if(r)toast('已檢舉')});
+  return;
+ }
+ const run=async()=>{const r=await rpc('swap_act',{p_match:id,p_action:a});if(r)toast(a==='received'?'交換完成！':a==='given'?'已記錄交貨':'已處理')};
+ const second=()=>modal('再確認一次',T[3],[{label:T[4],fn:run},{label:'還沒',cls:'ghost'}]);
+ modal(T[0],T[1],[{label:T[2],fn:T[3]?()=>setTimeout(second,0):run},{label:'返回',cls:'ghost'}]);
+});
+$('#resumeBtn').onclick=async()=>{const r=await rpc('swap_resume');if(r)toast('已恢復配對')};
+$('#editMe').onclick=()=>{
+ const me=S.me,lk=!!me.contact_locked;
+ const b=modal(lk?'修改位置／穿著':'修改聯絡方式','',[{label:'儲存',keep:true,fn:async()=>{const c=lk?me.contact:b.querySelector('#cB').value.trim();if(!lk&&!validContact(c)){toast(ERR.E_CONTACT);return}const r=await rpc('swap_register',{p_type:lk?me.contact_type:ctype,p_contact:c,p_note:b.querySelector('#nB').value});if(r){closeModal();toast('已更新')}}},{label:'取消',cls:'ghost'}],
+ (lk?`<p class="hint">配對過之後就不能改 IG／LINE，只能改位置／穿著</p>`:`<div class="seg" id="segB"><button data-t="ig">IG</button><button data-t="line">LINE</button></div><label class="f"><span id="cLabelB"></span><input id="cB" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(me.contact)}"></label><p class="hint" id="hintB"></p>`)+`<label class="f">現場位置／穿著（選填）<input id="nB" maxlength="30" autocomplete="off" value="${esc(me.note)}"></label>`);
+ if(lk)return;
+ const seg=b.querySelector('#segB'),set=t=>setType(seg,t,b.querySelector('#cLabelB'),b.querySelector('#hintB'),b.querySelector('#cB'));
+ seg.addEventListener('click',e=>{const x=e.target.closest('button');if(x)set(x.dataset.t)});set(me.contact_type);
+};
+
+/* ---------- checklist ---------- */
+function stat(s,i){return (S.stats||[]).find(x=>x.s===s&&x.i===i)||{w:0,h:0}}
+$('#editList').onclick=()=>{
+ F={tab:'charm',sel:{},dirty:false};
+ for(const e of S.entries){const k=e.s+'|'+e.i;const v=F.sel[k]||(F.sel[k]={});if(e.k==='want')v.w=true;else v.h=e.q}
+ const first=SERIES.find(s=>Object.keys(F.sel).some(k=>k.startsWith(s[0]+'|')));if(first)F.tab=first[0];
+ $('#sheet').hidden=false;drawTabs();drawItems();
+};
+function wantsIn(s){return Object.entries(F.sel).filter(([k,v])=>k.startsWith(s+'|')&&v.w).length}
+function drawTabs(){
+ $('#stabs').innerHTML=SERIES.map(([id,sh])=>{const n=Object.entries(F.sel).filter(([k,v])=>k.startsWith(id+'|')&&(v.h||v.w)).length;return `<button data-s="${id}" class="${id===F.tab?'on':''}">${sh}${n?`<em>${n}</em>`:''}</button>`}).join('');
+ const s=SERIES.find(x=>x[0]===F.tab),buyer=!(S.me&&S.me.swapper)&&!Object.values(F.sel).some(v=>v.h>0);$('#lim').textContent=`${s[2]}・每系列最多許願 2 款（已選 ${wantsIn(F.tab)}）・每款最多上架 10 個`+(buyer?'。你還沒有上架，許願會排在有上架的人後面':'');
+}
+function drawItems(){
+ const s=F.tab;
+ $('#items').innerHTML=SITEMS[s].map(i=>{
+  const v=F.sel[s+'|'+i]||{},st=stat(s,i),mine=S.entries.find(e=>e.s===s&&e.i===i&&e.k==='want');
+  const hot=st.w>=2&&st.w>st.h;
+  const rk=v.w&&mine?(mine.matched?'・你已配對':'・你排第 '+mine.rank+' 位'):'';
+  const have=v.h>0?`<span class="step"><button data-k="h" data-d="-1" aria-label="減少">−</button><b>上架 ${v.h}</b><button data-k="h" data-d="1" aria-label="增加">+</button></span>`:`<button class="tg" data-k="h" data-d="1" ${v.w?'disabled':''}>上架</button>`;
+  return `<div class="irow" data-i="${i}"><div class="nm"><b>${esc(iName(i))}${hot?'<span class="hot">熱門</span>':''}</b><span class="st">許願 ${st.w} 人・上架 ${st.h} 個${rk}</span></div><div class="ia">${have}<button class="tg w ${v.w?'on':''}" data-k="w" ${v.h>0?'disabled':''}>${v.w?'已許願':'許願'}</button></div></div>`;
+ }).join('');
+ let h=0,w=0;for(const v of Object.values(F.sel)){h+=v.h||0;if(v.w)w++}
+ $('#shSum').innerHTML=`上架 <b>${h}</b>・許願 <b>${w}</b>`;
+}
+$('#stabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F.tab=b.dataset.s;drawTabs();drawItems()});
+$('#items').addEventListener('click',e=>{
+ const b=e.target.closest('button[data-k]');if(!b||b.disabled)return;
+ const key=F.tab+'|'+b.closest('.irow').dataset.i,v=F.sel[key]||(F.sel[key]={});
+ if(b.dataset.k==='w'){if(!v.w&&wantsIn(F.tab)>=2){toast(ERR.E_WANT_LIMIT);return}v.w=!v.w}
+ else{const n=(v.h||0)+Number(b.dataset.d);if(n>10){toast(ERR.E_QTY);return}v.h=Math.max(0,n)}
+ F.dirty=true;drawTabs();drawItems();
+});
+$('#shClose').onclick=()=>{if(F&&F.dirty)modal('放棄這次的勾選？','還沒按儲存的內容不會留下來。',[{label:'放棄',fn:closeSheet},{label:'繼續勾選',cls:'ghost'}]);else closeSheet()};
+function closeSheet(){$('#sheet').hidden=true;F=null}
+$('#shSave').onclick=async()=>{
+ const items=[];for(const[k,v]of Object.entries(F.sel)){const[s,i]=k.split('|');if(v.h>0)items.push({s,i,k:'have',q:v.h});if(v.w)items.push({s,i,k:'want'})}
+ $('#shSave').disabled=true;
+ const r=await rpc('swap_save',{p_items:items});
+ $('#shSave').disabled=false;
+ if(r){closeSheet();toast(r.matches.some(m=>m.status==='active')?'已儲存，有新的配對！':'已儲存，系統會自動幫你配對')}
+};
+
+/* ---------- start & refresh ---------- */
+async function refresh(){if(!sb||busy||!$('#sheet').hidden||!$('#modal').hidden)return;const {data}=await sb.auth.getSession();if(data&&data.session)await rpc('swap_state');else{try{const r=await sb.rpc('swap_count');if(!r.error){if(r.data===null){S={phase:'closed'}}setCount(r.data)}}catch(e){}show()}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+setInterval(()=>{if(!document.hidden)refresh()},30000);
+if(!sb||!cfg.url||/你的/.test(cfg.url)){show();toast('網站設定還沒完成（config.js）')}else refresh();
+}
+</script>
+</body>
+</html>
