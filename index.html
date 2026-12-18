@@ -61,7 +61,7 @@ label.f input{display:block;width:100%;height:50px;margin-top:4px;padding:0 12px
 .link{background:none;border:0;color:var(--rose);font-weight:700;padding:10px 0;text-decoration:underline}
 </style>
 <section id="vLand" hidden>
-  <div class="slogan"><b>抵制黃牛 戰勝運氣</b><span>這個網站是為了讓今天有買的人，換到想要的款</span><br><span>網站將在 12/21 凌晨 00:00 下架，屆時會清空所有私人個資</span></div>
+  <div class="slogan"><b>抵制黃牛 戰勝運氣</b><span>這個網站是為了讓當天有買的人，換到想要的款</span><br><span>網站將在 12/21 凌晨 00:00 下架，屆時會清空所有私人個資</span></div>
   <div class="card"><ul class="rules" id="rulesA"></ul></div>
   <div class="card" id="regCard">
     <h2>開始登記</h2>
@@ -70,6 +70,7 @@ label.f input{display:block;width:100%;height:50px;margin-top:4px;padding:0 12px
     <p class="hint" id="hintA"></p>
     <label class="f">現場位置／穿著（選填，方便對方找你）<input id="nA" autocomplete="off" maxlength="30" placeholder="例如 粉色外套、在入口"></label>
     <button class="btn full" id="regBtn">開始登記</button>
+    <p class="mut" style="margin:8px 0 0;font-size:13px">請用同一個瀏覽器開這個網站，換瀏覽器要用代碼找回</p>
     <button class="link" id="showRec">已經登記過？用代碼找回</button>
     <div id="recBox" hidden>
       <label class="f">找回代碼（8 碼）<input id="recIn" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="9" placeholder="XXXX-XXXX"></label>
@@ -125,7 +126,7 @@ label.f input{display:block;width:100%;height:50px;margin-top:4px;padding:0 12px
   <div class="bar" id="frozenBar" hidden>你的帳號被 2 個人檢舉，已停止配對。</div>
 
   <div class="card">
-    <div class="code"><div><span class="mut">如果你的許願是行李，這個就是你的寄放密碼紙，請截圖牢記</span><br><b id="myCode"></b></div></div>
+    <div class="code"><div><span class="mut">如果你的許願是行李，這個就是你的寄放密碼紙，請截圖牢記</span><br><b id="myCode"></b><br><span class="mut" style="font-size:13px">換手機或換瀏覽器，用這組代碼找回</span></div></div>
     <div class="me"><span id="myContact"></span><button class="btn ghost small" id="editMe">修改</button></div>
   </div>
 
@@ -208,7 +209,7 @@ const SITEMS={charm:['rk','tk','tp','af','kg','sp'],mirror:['rk','tk','tp','af',
 const sName=s=>(SERIES.find(x=>x[0]===s)||[0,s])[1];
 const iName=i=>ITEMS[i]||i;
 const RULES=['非官方・個人發起','強烈建議同系列互換、原價出/收','沒有上架也能許願，但會排在有上架的人後面','建議不要轉帳購買，展期很長，歡迎自己來逛','配對成功後請現場面交，僅保留 3 小時，未交易將重新釋出','提防詐騙：要求先匯款、傳賣貨便連結，直接按檢舉'];
-const ERR={E_AUTH:'登入失敗，請重新整理再試',E_PHASE:'現在不是開放時間（12/18 開放登記和配對）',E_CONTACT:'帳號請用英文、數字和 . _ -（2～30 字）',E_NO_USER:'請先登記',E_FROZEN:'你的帳號已停止配對',E_BAD:'資料有誤，請重新整理',E_QTY:'每一款最多上架 10 個',E_BOTH:'同一款不能同時上架和許願',E_WANT_LIMIT:'每個系列最多許願 2 款',E_NEED_HAVE:'要先上架至少 1 款，才能許願',E_MATCH:'這組配對已經結束了',E_ROLE:'你不能按這個按鈕',E_TOO_EARLY:'還沒到可以按的時間',E_REPORT_WINDOW:'已超過可以檢舉的時間',E_REPORT_DUP:'你已經檢舉過這個人',E_REPORT_LIMIT:'每個帳號最多檢舉 2 人',E_BLOCKED:'這個帳號已被停止使用',E_CONTACT_LOCKED:'配對過之後就不能修改 IG／LINE',E_CODE:'找不到這組代碼，請再確認',E_TOO_MANY:'嘗試太多次，請 10 分鐘後再試',E_TOO_MANY_ACC:'這個 IG／LINE 已登記太多次，換手機請用找回代碼',E_HAS_ACCOUNT:'這支手機已經有登記資料，不能再找回別的帳號'};
+const ERR={E_AUTH:'登入失敗，請重新整理再試',E_PHASE:'現在不開放登記和配對',E_CONTACT:'帳號請用英文、數字和 . _ -（2～30 字）',E_NO_USER:'請先登記',E_FROZEN:'你的帳號已停止配對',E_BAD:'資料有誤，請重新整理',E_QTY:'每一款最多上架 10 個',E_BOTH:'同一款不能同時上架和許願',E_WANT_LIMIT:'每個系列最多許願 2 款',E_NEED_HAVE:'要先上架至少 1 款，才能許願',E_MATCH:'這組配對已經結束了',E_ROLE:'你不能按這個按鈕',E_TOO_EARLY:'還沒到可以按的時間',E_REPORT_WINDOW:'已超過可以檢舉的時間',E_REPORT_DUP:'你已經檢舉過這個人',E_REPORT_LIMIT:'每個帳號最多檢舉 2 人',E_BLOCKED:'這個帳號已被停止使用',E_CONTACT_LOCKED:'配對過之後就不能修改 IG／LINE',E_CODE:'找不到這組代碼，請再確認',E_TOO_MANY:'嘗試太多次，請 10 分鐘後再試',E_TOO_MANY_ACC:'這個 IG／LINE 已登記太多次，換手機請用找回代碼',E_HAS_ACCOUNT:'這支手機已經有登記資料，不能再找回別的帳號'};
 const CLOSE_AT=new Date('2026-12-21T00:00:00+08:00');
 for(const id of ['#rulesA','#rulesB'])$(id).innerHTML=RULES.map(r=>`<li>${esc(r)}</li>`).join('');
 
@@ -290,7 +291,7 @@ function render(){
  $('#myContact').innerHTML=`${me.contact_type==='ig'?'IG @':'LINE '}${esc(me.contact)}${me.note?`・<span class="mut">${esc(me.note)}</span>`:''}`;
  const pb=$('#phaseBar');
  pb.hidden=S.phase==='open';
- pb.textContent=S.phase==='before'?'12/18 00:00 才開放登記和配對':S.phase==='view'?'現在只能查看已配對的聯絡方式，12/21 00:00 關閉並刪除資料':'';
+ pb.textContent=S.phase==='before'?'12/18 00:00 才開放登記和配對':S.phase==='view'?'現在不會再配對了，已配對的人還能按「已交貨／已收到」，12/21 00:00 關站並刪除資料':'';
  $('#pauseBar').hidden=!(me.paused&&open);
  const pz=me.pause,who=pz?(pz.contact_type==='ig'?'@':'LINE ')+pz.contact:'';
  $('#pauseWhy').textContent=!pz?'':pz.reason==='noreply'?`${who} 回報聯絡不到你，這組已取消。`:`你和 ${who} 的「${sName(pz.s)}・${iName(pz.i)}」超過 3 小時沒完成，已自動取消。`;$('#frozenBar').hidden=!me.frozen;
@@ -305,7 +306,7 @@ function render(){
  $('#capBar').hidden=!(open&&me.give_active>=5&&me.give_left>0);
  const gate=(m,min)=>{const t=Date.parse(m.created_at)+min*60000;return nowS()>=t?'':hm(t)};
  const B=(m,a,label,min,cls)=>{const g=min?gate(m,min):'';return `<button class="btn ${cls===undefined?'ghost':cls}" data-act="${a}" data-id="${m.id}" ${g?'disabled':''}>${label}${g?`<small class="gt">${g} 後可按</small>`:''}</button>`};
- const rep=m=>{if(m.status==='cancelled'||(!open&&S.phase!=='view'))return '';if(m.reported)return '<p class="mut" style="margin:8px 0 0">你已檢舉這個人</p>';if(m.can_report)return `<button class="rep" data-act="report" data-id="${m.id}">檢舉這個人</button>`;const g=gate(m,10);return g&&!me.frozen&&me.reports_left>0?`<p class="mut" style="margin:8px 0 0">檢舉：${g} 後可按</p>`:''};
+ const rep=m=>{if((m.status==='cancelled'&&m.cancel==='frozen')||(!open&&S.phase!=='view'))return '';if(m.reported)return '<p class="mut" style="margin:8px 0 0">你已檢舉這個人</p>';if(m.can_report)return `<button class="rep" data-act="report" data-id="${m.id}">檢舉這個人</button>`;const g=gate(m,10);return g&&!me.frozen&&me.reports_left>0?`<p class="mut" style="margin:8px 0 0">檢舉：${g} 後可按</p>`:''};
  let h='';
  if(!act.length){
   const wants=S.entries.filter(e=>e.k==='want');
@@ -315,11 +316,11 @@ function render(){
   const give=m.role==='give',o=m.other;
   let note='',btns='';
   if(give){
-   note=m.received_at?'對方已標記收到，交出去後請按「已交貨」':'';
-   btns=B(m,'given','已交貨',5,'')+(m.received_at?'':B(m,'decline','不換')+B(m,'gone','這款沒了')+B(m,'noreply','對方沒回',30));
+   note=m.received_at?`對方標記已收到，${hm(m.expires_at)} 到時系統會當作你已交貨（上架扣 1 個）。沒交貨請按檢舉`:'';
+   btns=B(m,'given','已交貨',5,'')+(m.received_at||!open?'':B(m,'decline','不換')+B(m,'gone','這款沒了')+B(m,'noreply','對方沒回',30));
   }else{
-   note=m.given_at?'對方標記已交貨，你收到了嗎？':'';
-   btns=B(m,'received','已收到',5,'')+(m.given_at?'':B(m,'noreply','對方沒回',30));
+   note=m.given_at?`對方標記已交貨，${hm(m.expires_at)} 到時系統會當作你已收到。沒收到請按檢舉`:'';
+   btns=B(m,'received','已收到',5,'')+(m.given_at||!open?'':B(m,'noreply','對方沒回',30));
   }
   h+=`<article class="mc"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><span class="it">${esc(iName(m.i))}</span><span class="seen ${m.other_seen?'y':''}">${m.other_seen?'對方已讀':'對方未讀'}</span></div>
   <p class="role">${give?'你上架的這一款，對方許願了':'對方上架了你的願望商品'}</p>
@@ -329,7 +330,7 @@ function render(){
   ${o.wants.length?`<div class="grp"><span>對方的願望商品</span><div class="chips">${o.wants.map(x=>chip(x.s,x.i,1,'w')).join('')}</div></div>`:''}
   <p class="exp">${hm(m.expires_at)} 前沒完成，自動釋放</p>
   <p class="sl">建議同系列互換、不要轉帳購買・配對後請現場面交</p>
-  ${open?`<div class="acts">${btns}</div>${rep(m)}`:''}
+  ${open||S.phase==='view'?`<div class="acts">${btns}</div><p class="mut" style="margin:8px 0 0;font-size:13px">交完記得按，沒按的話系統會以為還沒換，可能再幫你配一組</p>${rep(m)}`:''}
   </article>`;
  }
  if(done.length)h+='<p class="sec">已完成</p>';
@@ -337,10 +338,10 @@ function render(){
   const lab=m.status==='done'?'已完成':m.role==='give'?'你已交貨':'你已收到';
   h+=`<article class="mc end"><div class="mh"><span class="tag ok">${lab}</span><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b></div><div class="who" style="margin:10px 0 0">${contactHtml(m.other)}</div>${rep(m)}</article>`;
  }
- const WHY={declined:m=>m.role==='give'?'你選了不換':'對方選了不換',noreply:()=>'有一方回報聯絡不到，已取消',expired:()=>'超過 3 小時沒完成，已自動取消',reported:()=>'已檢舉，配對結束',gone:m=>m.role==='give'?'你標記這款沒了':'對方表示這款已經沒了',cancelled:()=>'已取消：對方被多人檢舉，請不要再私下交易'};
+ const WHY={declined:m=>m.role==='give'?'你選了不換':'對方選了不換',noreply:()=>'有一方回報聯絡不到，已取消',expired:()=>'超過 3 小時沒完成，已自動取消',reported:()=>'已檢舉，配對結束',gone:m=>m.role==='give'?'你標記這款沒了':'對方表示這款已經沒了',cancelled:m=>m&&m.cancel==='withdrawn'?(m.role==='get'?'對方撤下這款了，系統會幫你配下一位':'對方取消許願了'):'已取消：對方被多人檢舉，請不要再私下交易'};
  if(ended.length)h+='<p class="sec">最近結束（3 小時內可以檢舉）</p>';
  for(const m of ended){
-  if(m.status==='cancelled'){h+=`<article class="mc end"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b></div><p class="cx">${esc(WHY.cancelled())}</p><p class="mut" style="margin:6px 0 0"><s>${m.other.contact_type==='ig'?'IG @':'LINE '}${esc(m.other.contact)}</s></p></article>`;continue}
+  if(m.status==='cancelled'&&m.cancel==='frozen'){h+=`<article class="mc end"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b></div><p class="cx">${esc(WHY.cancelled(m))}</p><p class="mut" style="margin:6px 0 0"><s>${m.other.contact_type==='ig'?'IG @':'LINE '}${esc(m.other.contact)}</s></p></article>`;continue}
   h+=`<article class="mc end"><div class="mh"><span class="tag">${esc(sName(m.s))}</span><b>${esc(iName(m.i))}</b><span class="mut">${esc((WHY[m.status]||(()=>''))(m))}</span></div><div class="who" style="margin:10px 0 0">${contactHtml(m.other)}</div>${rep(m)}</article>`;
  }
  $('#matchList').innerHTML=h;
